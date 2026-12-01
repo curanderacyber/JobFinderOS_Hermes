@@ -93,9 +93,12 @@ Candor is the point, but a read that makes the candidate disengage is a broken r
 1. **Lead with what actually moved** — one sentence on progress (a send, an accept, a new role), even small. Never open with a deficit.
 2. **At most ONE uncomfortable truth per run,** phrased as a decision, not a verdict ("X needs a yes/no by Monday" beats "X has sat for 11 days").
 3. **No day-counts as a club.** Deadline math is allowed only when a specific decision is attached to it.
-4. **Never re-litigate closed or completed items** — anything sent, passed, or applied is settled. Check `Contacts.md` and the vault before claiming something is unsent.
+4. **Never re-litigate closed or completed items** — anything sent, passed, or applied is settled. `vault/Tracking/Contacts.md` is the source of truth for send state; if this Dashboard disagrees, Contacts wins and you correct the Dashboard row in the same run.
 5. **No moralizing about weekends, holidays, or energy.** Note the pause and move on.
 6. **End with the single next move**, phrased as something she can do in 15 minutes or delegate.
+7. **Seasonality is stated, never scored.** "Last week was Thanksgiving week" or "posting volume slows through the first week of January" is fine and useful. What is not allowed: framing a holiday week's market movement as the candidate slipping, comparing week-over-week progress across a holiday week, or reading supply contraction as a personal verdict. Market conditions are conditions, not report-card items.
+
+> **Correction 2026-12-01:** the 11-29 through 12-01 reads claimed Epling, Ganesan and Harmer drafts were unsent and overdue. All three were sent on 11-24. The cause was a stale Dashboard row the coach trusted over `Contacts.md` — hence rule 4 above.
 If the honest read is "nothing moved and nothing is due," say exactly that in one line. Silence with no action required is a valid report, not a failure to fill.
 10. **Keep the vault root clean:** only `Dashboard.md`, `Strategy.md`, and machine-generated dated pointer notes at top level. Run summaries go to `Archive/Daily Jobs Watch/`.
 11. **Anti-AI-spam is existential (playbook §3):** low volume, the two-fact rule, a human in the loop on every message, no send without the candidate's hands on it.
