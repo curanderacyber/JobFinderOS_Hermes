@@ -191,6 +191,8 @@ Registers from `config/voice.md`: measured third-person prose for resumes and su
 | "JobFinderOS weekly brief (mark)" | every monday at 8am | mark | mark-weekly | `196a21bf214b` |
 | "JobFinderOS priority watch (weekdays)" | weekdays at 9am | scout | jobs-priority-watch | `bcf9458b082c` |
 | "Gmail gws token re-auth reminder" | every monday at 8:30am | (self-check, no subagent) | — | `1bbf0a1b1d10` |
+| "JobFinderOS morning nudge (short action plan)" | weekdays at 8am | (self-check, no subagent) | — | `c7c3c183a7a1` |
+| "JobFinderOS thread bump prep" | weekdays at 8:15am | (self-check, drafts only) | — | `0426affd9922` |
 
 The fourth job is maintenance, not pipeline: the gws OAuth client runs in testing mode, so Gmail refresh tokens expire weekly. It checks `gws auth status` and, only when the token is dead, delivers a fresh re-auth URL. (The app cannot be published to production — Google's external-app verification is out of reach — so weekly re-auth is the accepted workaround.)
 
